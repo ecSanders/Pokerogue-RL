@@ -1,0 +1,462 @@
+{
+  "protocol": {
+    "tag": "2026-11-13",
+    "episodes": 200,
+    "max_wave": 1001,
+    "greedy": false,
+    "seeds": "eval-0..eval-199"
+  },
+  "agents": {
+    "wave-deaths-curr": {
+      "checkpoint": "/home/eSanders/Pokerogue-RL/runs/wave-deaths-curr/policy.pt",
+      "update": 48701,
+      "step": 149999080,
+      "episodes": 200,
+      "wave_mean": 58.96,
+      "wave_ci": [
+        54.769875000000006,
+        63.4755
+      ],
+      "wave_median": 50.0,
+      "wave_p90": 100.0,
+      "wave_max": 200,
+      "ball_frac": 0.46226500000000004,
+      "gates": {
+        "50": {
+          "reached": 134,
+          "reached_frac": 0.67,
+          "cleared": 66,
+          "clear_rate": 0.4925373134328358,
+          "clear_ci": [
+            0.4092832758173668,
+            0.5762073162825507
+          ]
+        },
+        "100": {
+          "reached": 23,
+          "reached_frac": 0.115,
+          "cleared": 15,
+          "clear_rate": 0.6521739130434783,
+          "clear_ci": [
+            0.4488997690689164,
+            0.8118894536301776
+          ]
+        },
+        "150": {
+          "reached": 7,
+          "reached_frac": 0.035,
+          "cleared": 3,
+          "clear_rate": 0.42857142857142855,
+          "clear_ci": [
+            0.15821692226262685,
+            0.7495457695909742
+          ]
+        },
+        "200": {
+          "reached": 2,
+          "reached_frac": 0.01,
+          "cleared": 0,
+          "clear_rate": 0.0,
+          "clear_ci": [
+            0.0,
+            0.6576280471103807
+          ]
+        }
+      }
+    },
+    "wave-base-v1": {
+      "checkpoint": "/home/eSanders/Pokerogue-RL/runs/wave-base-v1/policy.pt",
+      "update": 147280,
+      "step": 453622400,
+      "episodes": 200,
+      "wave_mean": 59.35,
+      "wave_ci": [
+        55.539875,
+        63.475
+      ],
+      "wave_median": 50.0,
+      "wave_p90": 100.0,
+      "wave_max": 230,
+      "ball_frac": 0.43616,
+      "gates": {
+        "50": {
+          "reached": 140,
+          "reached_frac": 0.7,
+          "cleared": 77,
+          "clear_rate": 0.55,
+          "clear_ci": [
+            0.46735164077539126,
+            0.6299776436597098
+          ]
+        },
+        "100": {
+          "reached": 23,
+          "reached_frac": 0.115,
+          "cleared": 13,
+          "clear_rate": 0.5652173913043478,
+          "clear_ci": [
+            0.3681104930501695,
+            0.7436563166780135
+          ]
+        },
+        "150": {
+          "reached": 4,
+          "reached_frac": 0.02,
+          "cleared": 2,
+          "clear_rate": 0.5,
+          "clear_ci": [
+            0.15003570882017148,
+            0.8499642911798285
+          ]
+        },
+        "200": {
+          "reached": 1,
+          "reached_frac": 0.005,
+          "cleared": 1,
+          "clear_rate": 1.0,
+          "clear_ci": [
+            0.20654329147389294,
+            1.0
+          ]
+        }
+      }
+    },
+    "wave-deaths-ctrl": {
+      "checkpoint": "/home/eSanders/Pokerogue-RL/runs/wave-deaths-ctrl/policy.pt",
+      "update": 16233,
+      "step": 49997640,
+      "episodes": 200,
+      "wave_mean": 55.03,
+      "wave_ci": [
+        51.74425,
+        58.56
+      ],
+      "wave_median": 50.0,
+      "wave_p90": 89.1,
+      "wave_max": 150,
+      "ball_frac": 0.441735,
+      "gates": {
+        "50": {
+          "reached": 136,
+          "reached_frac": 0.68,
+          "cleared": 64,
+          "clear_rate": 0.47058823529411764,
+          "clear_ci": [
+            0.3886637521314314,
+            0.5541286644313081
+          ]
+        },
+        "100": {
+          "reached": 16,
+          "reached_frac": 0.08,
+          "cleared": 10,
+          "clear_rate": 0.625,
+          "clear_ci": [
+            0.3864064709793481,
+            0.815190174452472
+          ]
+        },
+        "150": {
+          "reached": 1,
+          "reached_frac": 0.005,
+          "cleared": 0,
+          "clear_rate": 0.0,
+          "clear_ci": [
+            0.0,
+            0.7934567085261071
+          ]
+        }
+      }
+    },
+    "wave-base-ctrl": {
+      "checkpoint": "/home/eSanders/Pokerogue-RL/runs/wave-base-ctrl/policy.pt",
+      "update": 45650,
+      "step": 140602000,
+      "episodes": 200,
+      "wave_mean": 51.91,
+      "wave_ci": [
+        49.145,
+        54.89525
+      ],
+      "wave_median": 50.0,
+      "wave_p90": 80.0,
+      "wave_max": 120,
+      "ball_frac": 0.5014799999999999,
+      "gates": {
+        "50": {
+          "reached": 129,
+          "reached_frac": 0.645,
+          "cleared": 52,
+          "clear_rate": 0.40310077519379844,
+          "clear_ci": [
+            0.32244049490705023,
+            0.4893654454008051
+          ]
+        },
+        "100": {
+          "reached": 15,
+          "reached_frac": 0.075,
+          "cleared": 4,
+          "clear_rate": 0.26666666666666666,
+          "clear_ci": [
+            0.1089727610318281,
+            0.5195088965768675
+          ]
+        }
+      }
+    },
+    "wave-v1-ctrl": {
+      "checkpoint": "/home/eSanders/Pokerogue-RL/runs/wave-v1-ctrl/policy.pt",
+      "update": 9740,
+      "step": 29999200,
+      "episodes": 200,
+      "wave_mean": 41.235,
+      "wave_ci": [
+        39.12,
+        43.45
+      ],
+      "wave_median": 43.0,
+      "wave_p90": 50.0,
+      "wave_max": 100,
+      "ball_frac": 0.36759000000000003,
+      "gates": {
+        "50": {
+          "reached": 83,
+          "reached_frac": 0.415,
+          "cleared": 17,
+          "clear_rate": 0.20481927710843373,
+          "clear_ci": [
+            0.13199762324683004,
+            0.3037566696266315
+          ]
+        },
+        "100": {
+          "reached": 2,
+          "reached_frac": 0.01,
+          "cleared": 0,
+          "clear_rate": 0.0,
+          "clear_ci": [
+            0.0,
+            0.6576280471103807
+          ]
+        }
+      }
+    },
+    "wave-v1-curr": {
+      "checkpoint": "/home/eSanders/Pokerogue-RL/runs/wave-v1-curr/policy.pt",
+      "update": 9740,
+      "step": 29999200,
+      "episodes": 200,
+      "wave_mean": 42.25,
+      "wave_ci": [
+        40.35,
+        44.17524999999999
+      ],
+      "wave_median": 40.0,
+      "wave_p90": 53.29999999999998,
+      "wave_max": 100,
+      "ball_frac": 0.401815,
+      "gates": {
+        "50": {
+          "reached": 71,
+          "reached_frac": 0.355,
+          "cleared": 23,
+          "clear_rate": 0.323943661971831,
+          "clear_ci": [
+            0.2265705638438528,
+            0.4393906128279448
+          ]
+        },
+        "100": {
+          "reached": 2,
+          "reached_frac": 0.01,
+          "cleared": 0,
+          "clear_rate": 0.0,
+          "clear_ci": [
+            0.0,
+            0.6576280471103807
+          ]
+        }
+      }
+    },
+    "exp-raw-norm-v1": {
+      "checkpoint": "/home/eSanders/Pokerogue-RL/runs/exp-raw-norm-v1/policy.pt",
+      "update": 3246,
+      "step": 9997680,
+      "episodes": 200,
+      "wave_mean": 40.75,
+      "wave_ci": [
+        38.295,
+        43.155
+      ],
+      "wave_median": 40.0,
+      "wave_p90": 55.29999999999998,
+      "wave_max": 100,
+      "ball_frac": 0.5194399999999999,
+      "gates": {
+        "50": {
+          "reached": 77,
+          "reached_frac": 0.385,
+          "cleared": 26,
+          "clear_rate": 0.33766233766233766,
+          "clear_ci": [
+            0.24199766918027013,
+            0.4487556063610354
+          ]
+        },
+        "100": {
+          "reached": 3,
+          "reached_frac": 0.015,
+          "cleared": 0,
+          "clear_rate": 0.0,
+          "clear_ci": [
+            0.0,
+            0.5615060804490177
+          ]
+        }
+      }
+    },
+    "exp-all-v1": {
+      "checkpoint": "/home/eSanders/Pokerogue-RL/runs/exp-all-v1/policy.pt",
+      "update": 3246,
+      "step": 9997680,
+      "episodes": 200,
+      "wave_mean": 30.11,
+      "wave_ci": [
+        28.679875,
+        31.550124999999998
+      ],
+      "wave_median": 30.0,
+      "wave_p90": 44.099999999999994,
+      "wave_max": 50,
+      "ball_frac": 0.391605,
+      "gates": {
+        "50": {
+          "reached": 7,
+          "reached_frac": 0.035,
+          "cleared": 0,
+          "clear_rate": 0.0,
+          "clear_ci": [
+            0.0,
+            0.35433884297520657
+          ]
+        }
+      }
+    },
+    "exp-v1": {
+      "checkpoint": "/home/eSanders/Pokerogue-RL/runs/exp-v1/policy.pt",
+      "update": 3255,
+      "step": 9999360,
+      "episodes": 200,
+      "wave_mean": 22.465,
+      "wave_ci": [
+        21.249875,
+        23.705124999999995
+      ],
+      "wave_median": 20.0,
+      "wave_p90": 36.099999999999994,
+      "wave_max": 49,
+      "ball_frac": 0.0,
+      "gates": {}
+    },
+    "heuristic": {
+      "episodes": 200,
+      "wave_mean": 20.12,
+      "wave_ci": [
+        18.79,
+        21.450124999999996
+      ],
+      "wave_median": 18.0,
+      "wave_p90": 35.0,
+      "wave_max": 60,
+      "ball_frac": 0.133905,
+      "gates": {
+        "50": {
+          "reached": 4,
+          "reached_frac": 0.02,
+          "cleared": 1,
+          "clear_rate": 0.25,
+          "clear_ci": [
+            0.045586062644636216,
+            0.6993639475573634
+          ]
+        }
+      }
+    },
+    "random": {
+      "episodes": 200,
+      "wave_mean": 5.555,
+      "wave_ci": [
+        5.225,
+        5.9
+      ],
+      "wave_median": 5.0,
+      "wave_p90": 8.0,
+      "wave_max": 17,
+      "ball_frac": 0.110685,
+      "gates": {}
+    }
+  },
+  "paired": {
+    "wave-deaths-curr vs wave-deaths-ctrl": {
+      "episodes": 200,
+      "mean_diff": 3.93,
+      "ci": [
+        -0.2901249999999999,
+        8.295124999999999
+      ],
+      "a_better": 68,
+      "b_better": 64
+    },
+    "wave-deaths-curr vs wave-base-v1": {
+      "episodes": 200,
+      "mean_diff": -0.39,
+      "ci": [
+        -5.25025,
+        4.47562499999999
+      ],
+      "a_better": 63,
+      "b_better": 74
+    },
+    "wave-base-v1 vs wave-base-ctrl": {
+      "episodes": 200,
+      "mean_diff": 7.44,
+      "ci": [
+        3.239875,
+        11.515374999999995
+      ],
+      "a_better": 83,
+      "b_better": 54
+    },
+    "wave-v1-curr vs wave-v1-ctrl": {
+      "episodes": 200,
+      "mean_diff": 1.015,
+      "ci": [
+        -1.7102499999999998,
+        3.7903749999999947
+      ],
+      "a_better": 72,
+      "b_better": 72
+    },
+    "exp-raw-norm-v1 vs exp-v1": {
+      "episodes": 200,
+      "mean_diff": 18.285,
+      "ci": [
+        15.809875,
+        20.91
+      ],
+      "a_better": 168,
+      "b_better": 25
+    },
+    "wave-base-v1 vs heuristic": {
+      "episodes": 200,
+      "mean_diff": 39.23,
+      "ci": [
+        35.104375,
+        43.515
+      ],
+      "a_better": 192,
+      "b_better": 2
+    }
+  }
+}
