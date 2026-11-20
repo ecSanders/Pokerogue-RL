@@ -182,7 +182,15 @@ def main() -> None:
         # Drop log rows written after the checkpoint; those updates are redone.
         log = out / "log.jsonl"
         if dd.main and log.exists():
-            rows = [r for r in log.read_text().splitlines() if json.loads(r)["update"] <= ckpt["update"]]
+            rows, bad = [], 0
+            for r in log.read_text().splitlines():
+                try:
+                    if json.loads(r)["update"] <= ckpt["update"]:
+                        rows.append(r)
+                except (json.JSONDecodeError, KeyError, TypeError):  # e.g. NUL bytes from a lost NFS write
+                    bad += 1
+            if bad:
+                print(f"dropped {bad} unreadable line(s) from {log}", flush=True)
             log.write_text("".join(r + "\n" for r in rows))
     elif args.init:
         policy.load_checkpoint(args.init, map_location=device)
