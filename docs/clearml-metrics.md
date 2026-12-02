@@ -91,8 +91,9 @@ flat or even rising loss is normal; judge a run by its outcome metrics.
 - **x-axis is the PPO update number** (absolute, also across Slurm requeues and `--resume`: the
   tracker subtracts ClearML's initial iteration offset). One update = `num_envs × rollout × world_size`
   env steps. `update` and `step` themselves are not reported; `step` is in `log.jsonl`.
-- **Subsampled.** Only every `--clearml-report-every` update is sent (default 10) because of the
-  ClearML free-tier metrics quota. `log.jsonl` has every update.
+- **Subsampled.** Only every `--clearml-report-every` update is sent (default 100) because of the
+  ClearML free-tier metrics quota (1 GB). `log.jsonl` has every update;
+  `scripts/clearml_upload.py --every N` re-uploads a run subsampled the same way.
 - **Missing points.** Keys whose value is `None` (e.g. `wave_mean` before any episode finished) or that
   are absent from a row (curriculum keys without `--snapshot-waves`, `gateN` before any episode reached
   wave N) are skipped, so a chart can start late or have gaps.

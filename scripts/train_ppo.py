@@ -143,7 +143,7 @@ def parse_args():
                    help="saved banks (runs/NAME/snapshots*.pkl) to fill this run's bank from at the start")
     p.add_argument("--clearml", action="store_true",
                    help="track the run in ClearML (needs ~/clearml.conf): args, log charts, console, checkpoints")
-    p.add_argument("--clearml-report-every", type=int, default=10,
+    p.add_argument("--clearml-report-every", type=int, default=100,
                    help="updates between scalar reports to ClearML (its free tier has a metrics quota)")
     p.add_argument("--clearml-upload-every", type=int, default=200,
                    help="updates between checkpoint uploads to ClearML (0: only the final one)")
