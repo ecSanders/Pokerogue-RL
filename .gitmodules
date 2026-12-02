@@ -1,3 +1,6 @@
 [submodule "pokerogue"]
 	path = pokerogue
 	url = https://github.com/pagefaultgames/pokerogue.git
+[submodule "CS6830-Final-Project"]
+	path = CS6830-Final-Project
+	url = https://github.com/ecSanders/CS6830-Final-Project
